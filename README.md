@@ -8,7 +8,7 @@ Co-Founder @ [Bachelor Of Computer Application-TU Student's help page](https://w
 ## 🏃 Existence Milestones (as of Wed Dec 16 00:14:52 UTC 2026)
  - ~26 Years.
  - ~312 Months.
- - ~{{days}} Days.
+ - ~9493 Days.
  - ~{{hours}} Hours.
  - ~{{minutes}} Minutes.
  - ~{{seconds}} Seconds.
