@@ -10,7 +10,7 @@ Co-Founder @ [Bachelor Of Computer Application-TU Student's help page](https://w
  - ~312 Months.
  - ~9499 Days.
  - ~227987 Hours.
- - ~{{minutes}} Minutes.
+ - ~13679246 Minutes.
  - ~{{seconds}} Seconds.
 
 ## 🤷 About
